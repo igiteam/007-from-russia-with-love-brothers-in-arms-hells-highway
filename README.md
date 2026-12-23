@@ -1,4 +1,4 @@
-<img width="340" height="479" alt="image" src="https://github.com/user-attachments/assets/a607f33d-822f-41e8-ba4c-4347e70dd645" />#  007-from-russia-with-love-brothers-in-arms-hells-highway
+#  007-from-russia-with-love-brothers-in-arms-hells-highway
 ## 007: From Russia with Love – Brothers in Arms: Hell's Highway Remake
 A remake of **Brothers in Arms: Hell's Highway** (2008, Gearbox Software), rebuilt in the **007: From Russia with Love** (2005, EA Redwood Shores) engine — using its third-person cover-and-gadget mechanics, Bond gadget set, and cinematic pacing as the technical base.
 
